@@ -1,1 +1,32 @@
-{"harness": "1.1", "name": "Annonser per kunde", "prompt": "A widget for my phone based on the Argentina-KPI artifact, with only the All customers ads table: per customer the ad cost and ROAS for the last 28 days, with change vs the previous period, and which customers have ads not connected or are not live.", "look": {"level": 2, "style": "Calm sheet", "idea": "Ad cost and ROAS per customer, last 28 days", "hero": "total ad cost and blended ROAS in large; rows in the other sizes", "verdict": "none", "archetype": "color-coded list", "palette": "white card, ink, blue accent #2743E3, green and red for change", "type": "default, hero 34"}, "hosts": [], "location": false, "settings": [], "connector": null, "feed": true, "updates": [{"kind": "routine", "origin": "inferred", "cron": "CRON_TZ=Europe/Oslo 44 6 * * *", "when": "every morning at about 7", "reads": [], "most": {"rows": 5}}]}
+{
+ "skill": "90c5cee9.ec3e0c05",
+ "harness": "1.1",
+ "name": "Butikk-KPI",
+ "prompt": "A widget for my phone based on the Argentina-KPI artifact. No totals. Per store: revenue (omsetning), ad spend, CPA / CPC and DG. I must be able to choose between today, weekly and monthly, each as last or period to date.",
+ "look": {
+  "level": 2,
+  "style": "Calm sheet",
+  "idea": "Revenue, ad spend, CPA, CPC and DG per store",
+  "hero": "a column table per store, with a period switch",
+  "archetype": "color-coded list",
+  "palette": "white card, ink, blue accent #2743E3, green and red for change",
+  "type": "default, hero 34"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "inferred",
+   "cron": "CRON_TZ=Europe/Oslo 44 6 * * *",
+   "when": "every morning at about 7",
+   "reads": [],
+   "most": {
+    "rows": 5
+   }
+  }
+ ]
+}
