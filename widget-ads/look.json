@@ -1,0 +1,8 @@
+{"level": 2, "use": "office", "core": "per customer: ad cost and ROAS for the last 28 days, with change vs previous period; customers with ads not connected or not live marked", "asked": "only what is in the screenshot: the All customers ads table (Cost, ROAS)", "theme": false, "build": "rates",
+"things": ["ledger row", "price tag", "receipt", "scoreboard", "ticker tape", "index card"],
+"ideas": [
+ {"name": "Ledger rows", "body": "one row per customer: name left, cost and ROAS in two right columns, change under each in green or red", "holds": "rows hold cost and ROAS, the change line holds the % vs previous period", "detail": "no CPA, conv., shop or result columns", "own": false, "ground": "#FFFEFA #242424 #2743E3 #565654 / dark #161616", "type": "default", "rows": "name, cost, ROAS on line 1; change on line 2", "fit": 5, "calm": false},
+ {"name": "ROAS ticker", "body": "big ROAS number per customer as a tape of tiles", "holds": "tile size by ROAS", "detail": "cost in small text", "own": false, "ground": "#161616 #F5E96B #FFFEFA", "type": "default", "rows": "tiles", "fit": 3, "calm": false},
+ {"name": "Spend bars", "body": "horizontal bars of cost per customer, ROAS at bar end", "holds": "bar length = cost", "detail": "no change", "own": false, "ground": "#FFFEFA #2743E3 #242424", "type": "default", "rows": "bar with label", "fit": 3, "calm": false},
+ {"name": "Calm sheet", "body": "white card, ink text, one blue accent for ROAS", "holds": "plain rows of cost and ROAS", "detail": "no shapes", "own": false, "ground": "#FFFFFF #181818 #767676 #2743E3 / dark #1C1C1E", "type": "default", "rows": "name over values", "fit": 4, "calm": true}
+]}

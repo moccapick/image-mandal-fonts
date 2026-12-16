@@ -1,0 +1,7 @@
+{"at": "2026-12-16T15:40:57Z", "synced": "2026-12-16T15:40:57Z", "rows": [
+ {"name": "Segel", "status": "live", "cost": 22515, "costChg": 2.975, "roas": 42.85, "roasChg": 0.792},
+ {"name": "Image Mandal", "status": "live", "cost": 11213, "costChg": -0.189, "roas": 4.71, "roasChg": 0.376},
+ {"name": "Sulland Mote", "status": "noads", "cost": null, "costChg": null, "roas": null, "roasChg": null},
+ {"name": "Vidi Mote", "status": "noads", "cost": null, "costChg": null, "roas": null, "roasChg": null},
+ {"name": "UP Søgne", "status": "prep", "cost": null, "costChg": null, "roas": null, "roasChg": null}
+]}
